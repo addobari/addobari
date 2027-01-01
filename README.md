@@ -36,14 +36,14 @@ Outside work I build the tools I wanted and couldn't find. Mostly macOS and the 
 ### Writing
 
 <!-- WRITING:START -->
+**[Everyone in E-Commerce Is Building for AI Agents. People Still Like to Shop.](https://addobari.substack.com/p/everyone-in-e-commerce-is-building)**<br>
+<sub>29 DEC 2026</sub>
+
+**[People Keep Asking Me Which Career Is Safe in AI. I Can’t Answer.](https://addobari.substack.com/p/people-keep-asking-me-which-career)**<br>
+<sub>27 DEC 2026</sub>
+
 **[You don't set the split](https://addobari.substack.com/p/you-dont-set-the-split)**<br>
 <sub>26 SEP 2026</sub>
-
-**[Whoever funds the boom claims the surplus](https://addobari.substack.com/p/whoever-funds-the-boom-claims-the)**<br>
-<sub>23 SEP 2026</sub>
-
-**[The unemployment rate can look fine and still be a bad deal](https://addobari.substack.com/p/the-unemployment-rate-can-look-fine)**<br>
-<sub>21 SEP 2026</sub>
 
 <sub>[ALL ESSAYS ON BE PRESENT &ensp;→](https://addobari.substack.com)</sub>
 <!-- WRITING:END -->
